@@ -1,0 +1,11 @@
+streamlit
+polars_lts_cpu==1.31.0
+pydantic==2.9.0
+pydantic_core==2.23.2
+pydantic-settings==2.4.0
+pymongo==4.5.0
+streamlit-modal
+s3fs
+loguru
+openpyxl
+pandas

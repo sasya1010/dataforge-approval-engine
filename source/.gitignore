@@ -1,0 +1,8 @@
+.idea
+.env
+.env-new
+.env-bt
+.env-divtik
+*/.idea/*
+**/__pycache__/**
+test.py
